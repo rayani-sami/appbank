@@ -130,6 +130,6 @@ public/
 
 ---
 
-## Développé par
+## Développé par me
 
-Stage BH Bank Tunisie — 2024/2025
+
